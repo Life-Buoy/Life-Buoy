@@ -2,7 +2,7 @@
 
 Systems programmer. I work in x86-64 assembly and operating-system internals.
 
-Currently focused on mathematics, systems programming, and Telegram bot development.
+Currently focused on mathematics and systems programming.
 
 ## Merged contributions
 
