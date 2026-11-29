@@ -1,8 +1,6 @@
 # Life-Buoy
 
-Systems programmer. I work in x86-64 assembly and operating-system internals.
-
-Currently focused on mathematics and systems programming.
+Systems programmer. I work in x86-64 assembly and operating-system internals, and I'm currently studying mathematics.
 
 ## Merged contributions
 
